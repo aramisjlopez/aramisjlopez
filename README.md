@@ -2,7 +2,7 @@
 
 I build software on my own time: a news site that writes and publishes itself, a golf game set across the solar system, a native Mac app and a study of the job market.
 
-New York · Economics, Williams College 2026
+New York · Economics, Williams '26
 
 **[Portfolio and résumé](https://aramis-lopez-resume.pages.dev)** · **[LinkedIn](https://www.linkedin.com/in/aramis-jl/)**
 
