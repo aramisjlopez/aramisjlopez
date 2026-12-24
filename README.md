@@ -71,7 +71,6 @@ New York · Economics, Williams College 2026
 |---|---|
 | [FirstRung](https://aramis-lopez-resume.pages.dev/#firstrung) | A job service for new graduates that reads the whole posting, so "entry level" really means entry level |
 | [Autopilot](https://aramis-lopez-resume.pages.dev/#autopilot) | Fills in my own job applications using only true answers, and waits for me when it doesn't have one |
-| [Kalshi backtest](https://aramis-lopez-resume.pages.dev/#b-kalshi) | A trading bot I tested before funding. It lost 8.52% per dollar staked over 1,319 market windows, so live trading stayed off |
 | [PolyWhale](https://aramis-lopez-resume.pages.dev/#b-polywhale) | Finds skilled Polymarket traders by ruling out the rest: 1,207 wallets down to 40 |
 | [Gotta Go NYC](https://aramis-lopez-resume.pages.dev/gotta-go/) | Manhattan's public restrooms on one map, with what's open right now |
 | [LocalFile Tools](https://aramis-lopez-resume.pages.dev/#b-localfile) | A browser extension that merges, splits, compresses and redacts PDFs without uploading them |
