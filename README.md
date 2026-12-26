@@ -109,10 +109,10 @@
 ><source media="(min-width: 768px) and (max-width: 920px)" srcset="assets/matrix-phone.webp" width="100%"
 ><img src="assets/matrix.webp" width="33.33%" align="top" alt="Matrix Rain. A live Windows wallpaper drawn on the graphics card, in 17 color themes."
 ></picture></a
-><a href="https://aramis-lopez-resume.pages.dev/gotta-go/"><picture
+><a href="https://gottagonyc.pages.dev/"><picture
 ><source media="(max-width: 620px)" srcset="assets/gottago-phone.webp" width="100%"
 ><source media="(min-width: 768px) and (max-width: 920px)" srcset="assets/gottago-phone.webp" width="100%"
-><img src="assets/gottago.webp" width="33.33%" align="top" alt="Gotta Go NYC. Manhattan’s public restrooms on one map, with what’s open right now."
+><img src="assets/gottago.webp" width="33.33%" align="top" alt="Gotta Go NYC. The nearest free bathroom in New York, across all five boroughs, with nothing to buy."
 ></picture></a
 ><a href="https://aramis-lopez-resume.pages.dev/#b-polywhale"><picture
 ><source media="(max-width: 620px)" srcset="assets/polywhale-phone.webp" width="100%"
@@ -178,7 +178,7 @@
 | **Rain Desk** | Every Kalshi rainfall market beside the live radar | [How it’s built](https://github.com/aramisjlopez/rain-desk) |
 | **Autopilot** | Fills in my own job applications using only true answers, and waits for me when it doesn’t have one | [Open](https://aramis-lopez-resume.pages.dev/#autopilot) |
 | **Matrix Rain** | A live Windows wallpaper drawn on the graphics card, in 17 color themes | [Open](https://aramis-lopez-resume.pages.dev/#b-matrix) |
-| **Gotta Go NYC** | Manhattan’s public restrooms on one map, with what’s open right now | [Open](https://aramis-lopez-resume.pages.dev/gotta-go/) |
+| **Gotta Go NYC** | The nearest free bathroom in New York, across all five boroughs, with nothing to buy | [Open](https://gottagonyc.pages.dev/) · [Code](https://github.com/aramisjlopez/gotta-go-nyc) |
 | **PolyWhale** | Finds skilled Polymarket traders by ruling out the rest: 1,207 wallets down to 40. It trades on paper only | [Open](https://aramis-lopez-resume.pages.dev/#b-polywhale) |
 | **Tilt** | A daily marble puzzle for iPhone | [Open](https://aramis-lopez-resume.pages.dev/#b-tilt) |
 | **Water Tracker** | A native Android hydration app in Kotlin and Jetpack Compose | [Open](https://aramis-lopez-resume.pages.dev/#b-watertracker) |
